@@ -10,12 +10,12 @@ Emulator : XDS510 USB
 4. Select 'Automatically determine ..." and click finish
 
 5. If "could not open source file 'cls.h'" error occured, you should follow some steps below
-  1) If you didn't install C6000 library, download it from TI homepage and install it(http://www.ti.com/tool/sprc090).
-  2) Open the project's properties.
-  3) Go to 'Build -> C6000 Compiler -> Include Options' tab
-  4) Add(or Change) #include search path(C6000 lib. installed path. In my case, "C:\ti\C6xCSL\include")
-  5) Go to 'Build -> C6000 Linker -> File Search Path' tab
-  6) Add(or Change) library search path at the bottom list(C6000 lib installed path. In my case, "C:\ti\C6xCSL\include")
+##   1) If you didn't install C6000 library, download it from TI homepage and install it(http://www.ti.com/tool/sprc090).
+##   2) Open the project's properties.
+##   3) Go to 'Build -> C6000 Compiler -> Include Options' tab
+##   4) Add(or Change) #include search path(C6000 lib. installed path. In my case, "C:\ti\C6xCSL\include")
+##   5) Go to 'Build -> C6000 Linker -> File Search Path' tab
+##   6) Add(or Change) library search path at the bottom list(C6000 lib installed path. In my case, "C:\ti\C6xCSL\include")
 
 6. If "could not open source file 'fastmath67x.h'" error occured, you should follow some steps below
   1) If you didn't install DSP Math library, download it from TI homepage and install it(http://www.ti.com/tool/mathlib).
