@@ -31,8 +31,26 @@ http://www.ti.com/tool/sprc090
 
 8. Click 'View -> Target Configurations' in menu bar
 
-9. Left clock 'User Defined -> New Target Configuration' in 'Target Configurations' window
+9. Right click 'User Defined -> New Target Configuration' in 'Target Configurations' window
 
 10. Type File name and click finish
 
-11. Double click *.ccxml 
+11. Double click '*.ccxml'
+
+12. Select the emulator and target DSP. Then click 'Test Connection'
+
+13. Right click on *.ccxml and select 'Launch Selected Configuration' in 'Target Configurations' window 
+
+14. Power on Device, check out connection device with emulator
+
+15. On CCS Debug mode, click 'Run -> Connect Target' in menu bar, or 'Alt + Ctrl + C'
+
+* below error occured, check out board soldering status. In my case, there is a bad soldering point at oscillator
+
+Error connecting to the target:
+Error 0x80000200/-1063
+Fatal Error during: OCS, 
+Bad Target Silicon Revision Number
+Please check your multi-processor configuration.
+The number of devices in the JTAG scan path
+must be correct for the silicon revision to be read.
