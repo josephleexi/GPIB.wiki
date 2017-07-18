@@ -45,7 +45,7 @@ http://www.ti.com/tool/sprc090
 
 15. On CCS Debug mode, click 'Run -> Connect Target' in menu bar, or 'Alt + Ctrl + C'
 
-* below error occured, check out board soldering status. In my case, there is a bad soldering point at oscillator
+* below error occured, check out board soldering status. In my case, there is a bad soldering point at oscillator. so there is no pulse on the board but power source
 
 Error connecting to the target:
 Error 0x80000200/-1063
