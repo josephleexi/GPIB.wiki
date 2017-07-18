@@ -27,4 +27,10 @@ Emulator : XDS510 USB
 
 7. If some error occured in each file, change each file properties(in my case, I found two errors in 'Object file directory' and 'Assembly file directory' in 'Build -> C6000 Compiler -> Advanced Options -> Directory Spectifier' menu)
 
-8. 
+8. Click 'View -> Target Configurations' in menu bar
+
+9. Left clock 'User Defined -> New Target Configuration' in 'Target Configurations' window
+
+10. Type File name and click finish
+
+11. Double click *.ccxml 
